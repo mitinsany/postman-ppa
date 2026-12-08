@@ -1,29 +1,29 @@
 Label: postman
 Codename: latest
-Date: Mon, 07 Dec 2026 14:56:30 UTC
+Date: Tue, 08 Dec 2026 21:51:27 UTC
 Architectures: amd64 arm64
 Components: main
 Changelogs: https://mitinsany.github.io/postman-ppa/changelogs/@CHANGEPATH@
 Description: Postman
 Custom apt repository for Postman (https://www.postman.com/)
 MD5Sum:
- b47bbf3a558b78f09877e666ae5a0dc1 539 main/binary-amd64/Packages
- 6ff243da6ad514f9be1fc8f67533d9d2 388 main/binary-amd64/Packages.gz
+ 26570f3f673e7c2176e4c1cebfa1fc1e 539 main/binary-amd64/Packages
+ e97302780c8dcb1b9b45333082b7ecde 387 main/binary-amd64/Packages.gz
  10e9c92f7959a6ad08a0227198994c20 133 main/binary-amd64/Release
- 44687589acf1c91e6aea8afe41cbbd72 539 main/binary-arm64/Packages
- 95a8190db7a2d501383cce653d2afac8 389 main/binary-arm64/Packages.gz
+ 6024b5616654fc37f787ec536e68a6bc 539 main/binary-arm64/Packages
+ 108b117ea75cb3f668c62a2f3770e470 389 main/binary-arm64/Packages.gz
  2b586695b5a89424625646d1e73fb18e 133 main/binary-arm64/Release
 SHA1:
- c52f1bbed805ab6f89b189f5ab9dbcc002e25f83 539 main/binary-amd64/Packages
- 083989862bd934f30c38c10df3f25e9c27b08a24 388 main/binary-amd64/Packages.gz
+ 040e764b9724ea5bdb83ca3d527b5bf43dd6f41e 539 main/binary-amd64/Packages
+ d95d7d7d861d5241af8814f908dea4467256cf7e 387 main/binary-amd64/Packages.gz
  ee594c7b6231f7f6843bbf59ad94dc036e799bb8 133 main/binary-amd64/Release
- c9b041915b9058c4fdbdc6a0835dd2f5b96a2f47 539 main/binary-arm64/Packages
- 3c77420d69a48ed3da297c033eef6fde7b08f718 389 main/binary-arm64/Packages.gz
+ 502514a830f5df6dff05ace1080838aecbe463e7 539 main/binary-arm64/Packages
+ b9f8d822bcf49eaf8d3913005c26b2fddbda067e 389 main/binary-arm64/Packages.gz
  82902ae11650845b99e5f320f0e6e42e96c29ff5 133 main/binary-arm64/Release
 SHA256:
- 6688b18d137c6c0cb2a841ce86bfbac0f2743087f5f8c42fb058a5719d1dae21 539 main/binary-amd64/Packages
- e25ff7183f7dd98760216751880150961ebb7342188e8b59ac0b904a64f28f0e 388 main/binary-amd64/Packages.gz
+ ebb70d6f94f8110657bbe107937394ca8a053dc4519ba2a58241ec747072d842 539 main/binary-amd64/Packages
+ 391621e9567220e136591bb8b01a97f08a9719475fac85c143dc0b626c5770eb 387 main/binary-amd64/Packages.gz
  56e5151f1dc03c3df2692545ad00cdacaf419474ecda8ed6ac004dccacdcc4cb 133 main/binary-amd64/Release
- 5e0c73ca2689bb9dfe43f69b050fb58919ce3b4088518663792f16e72dacf27f 539 main/binary-arm64/Packages
- 4268ffa2912ee219c81095e7b96ba9ae0bc5e11e5777643edda20190fecdb6c0 389 main/binary-arm64/Packages.gz
+ 141ed9987b00dbc92535da1645738758c51a29e1c6a70538870da90c53165e96 539 main/binary-arm64/Packages
+ 058c9d53d25bc7c938f6f39173987c7ad23ab8a7a50bedb45d86989cafdd9f3b 389 main/binary-arm64/Packages.gz
  92f0a67052ba3bb110a1c4c8eec139aedb2d6854284122e88f40738276ee67be 133 main/binary-arm64/Release
