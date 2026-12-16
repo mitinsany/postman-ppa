@@ -3,46 +3,46 @@ Hash: SHA512
 
 Label: postman
 Codename: latest
-Date: Tue, 15 Dec 2026 07:28:35 UTC
+Date: Wed, 16 Dec 2026 19:50:37 UTC
 Architectures: amd64 arm64
 Components: main
 Changelogs: https://mitinsany.github.io/postman-ppa/changelogs/@CHANGEPATH@
 Description: Postman
 Custom apt repository for Postman (https://www.postman.com/)
 MD5Sum:
- 372c54ef2417a99c84f6a45bc481c650 539 main/binary-amd64/Packages
- 52ee4b95a961bcfc9b0b5bf4610f9972 388 main/binary-amd64/Packages.gz
+ 061eb9692cc419a4e475377eb90a6cea 539 main/binary-amd64/Packages
+ c33ca5be6563190c33f2898dd77f77da 389 main/binary-amd64/Packages.gz
  10e9c92f7959a6ad08a0227198994c20 133 main/binary-amd64/Release
- 02a54b17d1aeb2ce0066b8268205afc6 539 main/binary-arm64/Packages
- 8546e450c8af42fc592533167c9db63a 386 main/binary-arm64/Packages.gz
+ b8a4827e5c7b3605ebd6adfc58ef8ee1 539 main/binary-arm64/Packages
+ 0cfe275c971fdc677c7f372ce7437988 389 main/binary-arm64/Packages.gz
  2b586695b5a89424625646d1e73fb18e 133 main/binary-arm64/Release
 SHA1:
- a69e168beb34a84f4a29a0b6b1682575674fe602 539 main/binary-amd64/Packages
- 6105ca272064b1428075c647f792be0f0685f1ef 388 main/binary-amd64/Packages.gz
+ 4efc68b0fb2ffdea258896a11db8dfe414247db4 539 main/binary-amd64/Packages
+ 790c07171b14839811696a7940e3d7b850f3cbd0 389 main/binary-amd64/Packages.gz
  ee594c7b6231f7f6843bbf59ad94dc036e799bb8 133 main/binary-amd64/Release
- 1292ad64cbc7ecf49563a3894625e45cfc6ffd78 539 main/binary-arm64/Packages
- 957c278c8a4fd2c1ac3570ca3baf824f1fefcf8b 386 main/binary-arm64/Packages.gz
+ f5d839b20a8472792915f7795a44755b1ef103f4 539 main/binary-arm64/Packages
+ 6e4ca91bb07274810d1583f0029295e45fd488e7 389 main/binary-arm64/Packages.gz
  82902ae11650845b99e5f320f0e6e42e96c29ff5 133 main/binary-arm64/Release
 SHA256:
- 152c0e14ec2d839d21d3d27c3ee5d8bad3ed6190d6d1de3d8f876b26e7f8cd26 539 main/binary-amd64/Packages
- 30534a0d550c6db5cbd63dc7903749981ba30916ab5e3b95c004ed974a65b07e 388 main/binary-amd64/Packages.gz
+ c50533507d0b57396a8906d902a5e8ead4831db39e437a913e53d34f8a1b63ac 539 main/binary-amd64/Packages
+ 9b12ffa557db7672b5fdc697fd13bfe1f860beb18c5ba1ecfcacfa969e7ec7ff 389 main/binary-amd64/Packages.gz
  56e5151f1dc03c3df2692545ad00cdacaf419474ecda8ed6ac004dccacdcc4cb 133 main/binary-amd64/Release
- 8d26dd5ed068d32ee21bd20d641061c6d6454f47bec77921a9a0a3d39e45d148 539 main/binary-arm64/Packages
- 6fe1596d044797eae2e551f9227b1c04552aa43c76af192daae6b3fccdbdca79 386 main/binary-arm64/Packages.gz
+ 86ea89ca2efe8527f2bb550dd8b87d28857dd8beffb8f7812c1ffda3c6c50845 539 main/binary-arm64/Packages
+ ec5ccd2115fbea0f58814316c969955e5ab0158215bc61629b000b8718f4bced 389 main/binary-arm64/Packages.gz
  92f0a67052ba3bb110a1c4c8eec139aedb2d6854284122e88f40738276ee67be 133 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1T3OgAZisUp0g/DhzWpAqLWJ9zQFAmsg7CMACgkQzWpAqLWJ
-9zRpfBAAqBGD6UySFddC73MKvcVBPQ4WLDXtb7nZIA/PKpI+cY3ImwtxLmdN1S8W
-tNGTiTLVdf5SSPYzZUYOF+KKUJSxNahfj/R5wrdRp50sZJhuMo1Sk7yxLpb0tj/S
-QR8jLM3Whcs+Za5uOL0iw4mclHxaTrNtCw77rpd+KadPVooWMNJYONeCW5JlLfUO
-YuvlgaH+KatDkaToUi98BVlBoiVNDl+gl/ITiKrEn+kny6P4Elx9527HoC3MUnsg
-mvA55URrWYjaGUdYh5aFPisi8K3+WXzMfKUKPdWm3J3GuZzEjE3qixuo7nTaVOmU
-Gau/o+pfKb7WYlbuBEx4NtbY+pIEPfL8AVp/rHiPc2SBRQcaB3O21mWTQD/jaAmg
-VeBmHPVs1savydpS3R18nga2eIAOkK6EteK1/A0bYXe0NEcN0RPE0fHd0dQWByAN
-I7qchc25EYt2j3NAMi2mRc1SVmaGbUVamoD357PC1FbCfR4n0ffELYgqoHJ7pCua
-iyDOYQWXlPkpZiX4EoGiNKtcgUhAQEmrqK87xypyTyfyHVy7yYXBWFDr/OIls/95
-uSQfq7WlIA0H+s2vOZKx9dageHnOv5lEwDtOHGFbYMcVnQU7aYbi6DYbYKstEz0q
-3Tg023NXkGwSkv5rn5VfsofVWAsNSiRrCldLzrBjt6ddI2Fb6Rk=
-=XepD
+iQIzBAEBCgAdFiEE1T3OgAZisUp0g/DhzWpAqLWJ9zQFAmsi640ACgkQzWpAqLWJ
+9zQnJxAAsER9j1NZbhbnhBL5sWu761hmCPIKwn1bgjvBuZJQ3r+GG/s3AoO8gzTY
+1DJjK2xC6w3vLGk1t9zDMAw57BLd6sHpyBdfbWnM763ZOqCbQWl1XTLKpfFCAzk3
+adAW1j+an9tjDFfHKwJ8yXilzJ7YJdO7Y455tvLyyOjce+a894fiANhGRUQvgv55
+PTBVB5P0x4BNH5W0rLMhje0+YT9sFSxgu0zNdK6ybRCuHFEUwILRnsjIPFja6qz+
+CZKja4CROqk0mKXN9WUnrHGH4HoWxD6fnnGHS+hicoXzkP1ewFyGVe738wRggCzO
+wGH9hmCjYD5Eypvz4H1Nx1jG4e6ErrH2oGSoFpgsQ1DFNG/XOmfS/aRUxpsUwtDu
+Rc0D7wtTJZ6y4i/ZvclxZZrW0GCy4cYF23nomXryXkHvagybxXlKFPKRXBnsTCT6
+R5HLxDzTJKweDiCnNqqjqHvroG8R1NfOCyrZV1ISJiOfe7emxo65bn22mOfaaUAn
+CJ4GCSGdnc0bm4lo3hJCThStxaNf5PFWuJT6pE8R/J0L4ttt9G0EAS8T8LNLBapv
+S0GW3bCuVAG3OEPd19yv06Y153OhfyQVYhpJINL/vx4xUNIKOU7fuS6ee2FSLwq6
+CmyVTiY6GX5Vk1iAjetNNVR8JbhkS+bG7oWWalh20YbALoINebE=
+=kb8l
 -----END PGP SIGNATURE-----
