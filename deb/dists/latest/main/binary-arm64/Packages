@@ -1,5 +1,5 @@
 Package: postman
-Version: 12.42.2-3
+Version: 12.42.3-3
 License: Postman Terms
 Vendor: https://www.postman.com/
 Architecture: arm64
@@ -9,10 +9,10 @@ Depends: curl, tar, gzip
 Homepage: https://www.postman.com/
 Priority: optional
 Section: devel
-Filename: pool/main/p/postman/postman_12.42.2-3_arm64.deb
+Filename: pool/main/p/postman/postman_12.42.3-3_arm64.deb
 Size: 1992
-SHA256: a698dd883510ccd0ec4574576f3dc4e58e4dceefabf03d34d130a004a5638ec9
-SHA1: ee0182989304337b8d2b5f6946d5a02b78822df3
-MD5sum: af6e49cd3a5db54c9843a0b375bc4998
+SHA256: 719a72e822f3b2d14325686b3f39b9cba153a37cf2c686f8a0c1c7b13530f8fb
+SHA1: 8fba7f77ec6fded865945da345f0c605189765aa
+MD5sum: 0e73e6a794a85bdc470a8cf22309e949
 Description: Postman API Platform
 

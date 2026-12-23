@@ -1,10 +1,10 @@
 {
   "code": "postman-amd64",
   "package": "postman",
-  "version": "12.42.2-3",
-  "upstream_version": "12.42.2",
+  "version": "12.42.3-3",
+  "upstream_version": "12.42.3",
   "architecture": "amd64",
   "description": "Postman API Platform",
-  "download_url": "https://dl.pstmn.io/download/version/12.42.2/linux64",
-  "download_sha256": "9de8e0f17586f2b229251cdf51562e3e39fc774cef30ddf477d0dc039b61f8a3"
+  "download_url": "https://dl.pstmn.io/download/version/12.42.3/linux64",
+  "download_sha256": "3bd63d88a725eef8aa7a9ffde339da18a3af4905ae675eed4eb34deb20d94534"
 }
